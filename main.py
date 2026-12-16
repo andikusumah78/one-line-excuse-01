@@ -1,7 +1,8 @@
-"""Write a one-line excuse for hitting snooze to /output/entry.txt.
+"""Snooze excuse entry: one fixed funny line, written to a file.
 
-The line is fixed and deterministic: the sleeper refuses to abandon
-a dream right at its plot twist.
+Deterministic pure-stdlib Python. The sleeper buys the dream nine
+more minutes rather than abandon it right at the plot twist, and
+the program writes that excuse to /output/entry.txt every run.
 """
 
 import os
